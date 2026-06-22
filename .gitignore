@@ -1,0 +1,37 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.pytest_cache/
+__pycache__/
+*.egg-info/
+.coverage
+coverage/
+.nyc_output/
+.cache/
+temp/
+tmp/
+.turbo/
+.next/
+
+# Application data
+~/.hiring-os-*
+.hiring-os-*
+
+# Editor
+.vscode
+.idea
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.DS_Store
